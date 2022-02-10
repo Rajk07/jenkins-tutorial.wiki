@@ -19,7 +19,7 @@ The link to article I have referred is :
 
 3. Notable changes done in pom.xml file: 
 a. Added following 3 plugins, maven-source-plugin, site-maven-plugin, maven-deploy-plugin
-
+<!-- 
 	<build>
 		<plugins>
 			<plugin>
@@ -73,7 +73,7 @@ a. Added following 3 plugins, maven-source-plugin, site-maven-plugin, maven-depl
 
 
 		</plugins>
-	</build>
+	</build> -->
 b. Also, we have to add location for internal repo: For this we have added the following entry in distribution management: 
 
 <distributionManagement>
