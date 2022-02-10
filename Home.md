@@ -83,3 +83,26 @@ b. Also, we have to add location for internal repo: For this we have added the f
 			<url>file://${project.build.directory}/mvn-artifact</url>
 		</repository>
 	</distributionManagement>
+
+c. added this in properties: 
+
+<properties>
+		<github.global.server>github</github.global.server>
+		<maven.compiler.source>8</maven.compiler.source>
+		<maven.compiler.target>8</maven.compiler.target>
+</properties>
+
+d. added the following too: 
+
+	<url>https://github.com/Rajk07/host-maven-repo-example.git</url>
+	<scm>
+		<url>https://github.com/Rajk07/host-maven-repo-example.git</url>
+		<connection>scm:git:git@github.com/Rajk07/host-maven-repo-example.git</connection>
+		<developerConnection>scm:git:git@github.com/Rajk07/host-maven-repo-example.git</developerConnection>
+	</scm>
+
+4. One more error while building arisen is : related to compilation issue. So changed Build path to point to proper jdk. 
+
+5. The following command need to be used while Maven build: 
+
+> mvn clean deploy
