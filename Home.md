@@ -20,7 +20,7 @@ The link to article I have referred is :
 3. Notable changes done in pom.xml file: 
 a. Added following 3 plugins, maven-source-plugin, site-maven-plugin, maven-deploy-plugin
 
-	`<build>
+	<build>
 		<plugins>
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
@@ -73,33 +73,33 @@ a. Added following 3 plugins, maven-source-plugin, site-maven-plugin, maven-depl
 
 
 		</plugins>
-	</build>` 
+	</build>
 b. Also, we have to add location for internal repo: For this we have added the following entry in distribution management: 
 
-`<distributionManagement>
+<distributionManagement>
 		<repository>
 			<id>internal.repo</id>
 			<name>Temporary Staging Repository</name>
 			<url>file://${project.build.directory}/mvn-artifact</url>
 		</repository>
-	</distributionManagement>`
+	</distributionManagement>
 
 c. added this in properties: 
 
-`<properties>
+<properties>
 		<github.global.server>github</github.global.server>
 		<maven.compiler.source>8</maven.compiler.source>
 		<maven.compiler.target>8</maven.compiler.target>
-</properties>`
+</properties>
 
 d. added the following too: 
 
-	`<url>https://github.com/Rajk07/host-maven-repo-example.git</url>
+	<url>https://github.com/Rajk07/host-maven-repo-example.git</url>
 	<scm>
 		<url>https://github.com/Rajk07/host-maven-repo-example.git</url>
 		<connection>scm:git:git@github.com/Rajk07/host-maven-repo-example.git</connection>
 		<developerConnection>scm:git:git@github.com/Rajk07/host-maven-repo-example.git</developerConnection>
-	</scm>`
+	</scm>
 
 4. One more error while building arisen is : related to compilation issue. So changed Build path to point to proper jdk. 
 
