@@ -1,0 +1,9 @@
+`<settings>
+  <servers>
+    <server>
+      <id>github</id>
+      <username>github_user_name</username>
+      <password>github_password</password>
+    </server>
+  </servers>
+</settings>`
