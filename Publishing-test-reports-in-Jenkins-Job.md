@@ -1,7 +1,7 @@
 1. We need to have JUnit plugin. 
 2. Create a free style project.
 <p> 
- a. Check Github project -> Give Project url (https://github.com/Rajk07/jenkins-tutorial/) <p>
+ a. General -> Check Github project -> Give Project url (https://github.com/Rajk07/jenkins-tutorial/) <p>
 <p> b. Source Code Management -> Choose Git -> Give repository url ( e.g.: https://github.com/Rajk07/jenkins-tutorial.git) -> Give Credentials (username, password: Personal Access Token) -> Branches to build ( */main) </p>
  <p>c. Build Triggers -> GitHub hook trigger for GitSCM polling </p>
  <p>d. Build Environment-> Delete workspace before build starts </p>
