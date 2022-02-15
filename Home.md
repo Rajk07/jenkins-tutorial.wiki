@@ -3,7 +3,7 @@ Welcome to the jenkins-tutorial wiki!
 The Changes Done for Hosting Maven artifacts on Github: 
 
 1. Added settings.xml file in .m2/settings.xml 
-This file is also present in otherFiles folder 
+This file is also present in the sidebar of this wiki page.
 
 For this we need to supply github credentials: 
 a. either we can pass username, password. (But this was not working). refer: settings_backup.xml 
